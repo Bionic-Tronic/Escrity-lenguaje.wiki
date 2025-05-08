@@ -13,4 +13,4 @@ El nombre de **Escrity** originalmente nacio de la idea de escribir y esa era la
 ## ¿Que extensión seria la oficial de este interpreter?
 La extensión elegida para este interprete es la `*.ty` por las dos ultimas letras del nombre del interprete.
 ## ¿Como puedo ver las funciones para escribir en Escrity?
-Aun se esta creando
+Podras verlas [Aqui](https://github.com/Bionic-Tronic/Escrity-lenguaje/wiki/Funcionalidades-interpreter)
