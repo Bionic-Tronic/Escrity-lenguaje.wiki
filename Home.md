@@ -12,5 +12,7 @@ Como dije al inicio el objetivo es crear un interpreter orientado a protocolos y
 El nombre de **Escrity** originalmente nacio de la idea de escribir y esa era la idea anteriormente de Escrity.
 ## ¿Que extensión seria la oficial de este interpreter?
 La extensión elegida para este interprete es la `*.ty` por las dos ultimas letras del nombre del interprete.
+## ⚠️Nota⚠️
+El interprete(Escrity) se encuentra en la actualidad en un estado de solución de errores provocados por solo agregar un soporte rapido a las funciones y no se agregaran más hasta que todas las actuales esten solucionadas(al menos en un estado util). Pero no todas estan dañadas.
 ## ¿Como puedo ver las funciones para escribir en Escrity?
 Podras verlas [Aqui](https://github.com/Bionic-Tronic/Escrity-lenguaje/wiki/Funcionalidades-interpreter)
