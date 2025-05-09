@@ -40,3 +40,39 @@ sendText(a)
 ```
 Para saber el tipo de una variable se creo la función: `gettype()` devuelve el tipo de la variable.
 Los tipos de datos admitidos son: `int` o `interger`, `string`, `char`, `float` y `bool`.
+## Operadores
+Los operadores aqui son:
+```
+//Asignacion '='
+variable = 45
+//Comparación '=='
+1 == 1
+//Distindo de '!='
+2 != 3
+//Mayor que '>'
+5 > 6
+//Menor que '<'
+12 < 23
+//Menor igual que '<='
+12 <= 12
+//Mayor igual que '>='
+89 >= 100
+//Incremento '++', '+='
+variable++
+variable+=4
+//Decremento '--', '-='
+variable--
+variable-=6
+//Multiplicación '*'
+5 * 5
+variable *= 5
+//Division '/'
+18 / 2
+variable /= 5
+//Fecha '=>'
+//Este crea una nueva variable apartir de una ya existente.
+a = 12
+a => b // a crea b y obtine su valor
+sendText(b)//output: 12
+```
+Aun faltan agregar soporte a los operadores logicos: `||`, `&&` y entre otros.
