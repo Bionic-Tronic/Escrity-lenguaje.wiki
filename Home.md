@@ -15,4 +15,4 @@ La extensión elegida para este interprete es la `*.ty` por las dos ultimas letr
 ## ⚠️Nota⚠️
 El interprete(Escrity) se encuentra en la actualidad en un estado de solución de errores provocados por solo agregar un soporte rapido a las funciones y no se agregaran más hasta que todas las actuales esten solucionadas(al menos en un estado util). Pero no todas estan dañadas.
 ## ¿Como puedo ver las funciones para escribir en Escrity?
-Podras verlas [Aqui](https://github.com/Bionic-Tronic/Escrity-lenguaje/wiki/Funcionalidades-interpreter)
+Podras verlas mas abajo como paginas creadas de esta wiki.
