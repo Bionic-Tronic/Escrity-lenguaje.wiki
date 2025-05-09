@@ -39,3 +39,4 @@ a = 12
 sendText(a)
 ```
 Para saber el tipo de una variable se creo la función: `gettype()` devuelve el tipo de la variable.
+Los tipos de datos admitidos son: `int` o `interger`, `string`, `char`, `float` y `bool`.
