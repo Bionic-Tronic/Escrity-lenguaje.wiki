@@ -37,4 +37,16 @@ clear()
 
 //devuleve el tamaño de un archivo
 get_size("archivo.txt")
+
+//crea una carpeta
+mkdir("capeta",0755)
+
+//Obtine el valor dado por terminal
+getInput(int)
+
+//Devuelve true si una carpeta existe y false sino existe
+is_dir("carpeta")
+
+//Cambia el color del texto de la terminal
+setColorText(1)
 ```
