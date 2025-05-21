@@ -1,17 +1,17 @@
 # Inicio
 Aqui lo más simple del interpreter
 ## imprimir algo por la terminal
-Para imprimir algo en la terminal se usa la función `sendText()`
+Para imprimir algo en la terminal se usa la función `puts()`
 Ejemplo:
 ```
 //Imprimir una cadena de texto
-sendText("Hola, mundo\n")
+puts("Hola, mundo\n")
 //Imprimir un número
-sendText(56)
+puts(56)
 //Imprimir un flotante
-sendText(3.14)
+puts(3.14)
 //Imprimir un caracter
-sendText('a')
+puts('a')
 ```
 Los comentarios aqui existen y son de una sola linea. Para crearlos se usa: `//` o `#`
 ## Obtener algo por la terminal
@@ -19,13 +19,13 @@ Para obtener datos desde la terminal se usa la función: `getInput()`. Esta func
 Ejemplo:
 ```
 //Obtener un string
-sendText("Ingresa tu nombre: ")
+puts("Ingresa tu nombre: ")
 nombre = getInput(string)
 //Obtener un int
-sendText("Ingresa tu edad: ")
+puts("Ingresa tu edad: ")
 edad = getInput(int)
 //Obtener un float
-sendText("Ingresa un flotante: ")
+puts("Ingresa un flotante: ")
 flotante = getInput(float)
 ```
 ## Variables y tipo de datos
@@ -36,7 +36,7 @@ Ejemplo:
 //Creación de una variable
 a = 12
 //Uso de una variable
-sendText(a)
+puts(a)
 ```
 Para saber el tipo de una variable se creo la función: `gettype()` devuelve el tipo de la variable.
 Los tipos de datos admitidos son: `int` o `interger`, `string`, `char`, `float` y `bool`.
